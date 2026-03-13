@@ -1,0 +1,41 @@
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.input.error {
+  border-color: #dc3545;
+}
+
+.errorMessage {
+  display: block;
+  margin-top: 5px;
+  color: #dc3545;
+  font-size: 14px;
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 100px;
+}

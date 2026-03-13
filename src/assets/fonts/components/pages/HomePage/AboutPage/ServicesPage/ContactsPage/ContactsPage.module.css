@@ -1,0 +1,64 @@
+.pageTitle {
+  font-size: 36px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #333;
+}
+
+.contactsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.form {
+  max-width: 500px;
+}
+
+.successMessage {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.infoSection {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.infoItem {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.infoIcon {
+  font-size: 24px;
+  min-width: 40px;
+}
+
+.infoItem h3 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.infoItem p {
+  color: #666;
+  margin-bottom: 3px;
+}
+
+@media (max-width: 768px) {
+  .contactsGrid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

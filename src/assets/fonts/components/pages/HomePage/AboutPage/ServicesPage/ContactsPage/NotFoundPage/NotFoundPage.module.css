@@ -1,0 +1,25 @@
+.notFound {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.code {
+  font-size: 120px;
+  color: #007bff;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.text {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 40px;
+}
